@@ -1,0 +1,95 @@
+@{
+    ViewData["Title"] = "AI Laptop Predictor";
+}
+
+<div class="row justify-content-center pt-4">
+    <div class="col-md-8 text-center mb-5 fade-up">
+        <h1 class="display-4 font-weight-bold mb-3">
+            Predict Your Next <span class="gradient-text">Laptop's Price</span>
+        </h1>
+        <p class="text-dim lead">
+            Advanced Machine Learning model trained on the latest market trends to give you accurate estimates in seconds.
+        </p>
+    </div>
+
+    <div class="col-md-7 fade-up delay-1">
+        <div class="glass-card p-5">
+            <h3 class="mb-4 font-weight-bold">Laptop Specifications</h3>
+            
+            <form method="post" asp-action="Predict" onsubmit="showLoader()">
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="form-group">
+                            <label class="form-label">BRAND NAME</label>
+                            <select name="Brand" class="form-select" required>
+                                <option value="" disabled selected>Select Brand</option>
+                                <option>Apple</option>
+                                <option>Dell</option>
+                                <option>HP</option>
+                                <option>Lenovo</option>
+                                <option>Asus</option>
+                                <option>Acer</option>
+                                <option>MSI</option>
+                                <option>Microsoft</option>
+                                <option>Razer</option>
+                                <option>Samsung</option>
+                                <option>LG</option>
+                                <option>Gigabyte</option>
+                                <option>Alienware</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="form-group">
+                            <label class="form-label">PROCESSOR TYPE</label>
+                            <select name="Processor" class="form-select" required>
+                                <option value="" disabled selected>Select Processor</option>
+                                <option>i3</option>
+                                <option>i5</option>
+                                <option>i7</option>
+                                <option>i9</option>
+                                <option>M1</option>
+                                <option>M2</option>
+                                <option>M2 Max</option>
+                                <option>M2 Ultra</option>
+                                <option>Ryzen 5</option>
+                                <option>Ryzen 7</option>
+                                <option>Ryzen 9</option>
+                                <option>Pentium</option>
+                                <option>Celeron</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="form-group">
+                            <label class="form-label">RAM (GB)</label>
+                            <input type="number" name="RAM" class="form-control" placeholder="e.g. 16" min="4" max="128" step="4" required />
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="form-group">
+                            <label class="form-label">STORAGE (GB)</label>
+                            <input type="number" name="Storage" class="form-control" placeholder="e.g. 512" min="128" max="8192" step="128" required />
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="form-group">
+                            <label class="form-label">SCREEN SIZE</label>
+                            <input type="number" name="ScreenSize" class="form-control" placeholder="e.g. 15.6" min="10" max="21" step="0.1" required />
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center mt-4">
+                    <button type="submit" class="btn btn-primary btn-lg w-100 py-3">
+                        GENERATE PREDICTION
+                    </button>
+                    <button type="reset" class="btn btn-link text-dim mt-3">Reset Form</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

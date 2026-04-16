@@ -1,0 +1,63 @@
+@model Laptop_Price_Prediction_System.Models.LaptopData
+@{
+    ViewData["Title"] = "Prediction Result";
+}
+
+<div class="row justify-content-center pt-4">
+    <div class="col-md-9 text-center mb-5 fade-up">
+        <h2 class="font-weight-bold mb-2 text-dim" style="letter-spacing: 0.2em;">PREDICTION COMPLETE</h2>
+        <div class="price-display">₹@ViewBag.Price</div>
+        <p class="text-dim lead">Estimated Market Value for your configuration</p>
+    </div>
+
+    <div class="col-md-10">
+        <div class="row">
+
+            <div class="col-md-4 fade-up delay-1">
+                <div class="glass-card p-4 h-100">
+                    <h5 class="font-weight-bold mb-4 gradient-text">Configuration</h5>
+                    <div class="mb-3">
+                        <small class="text-dim d-block">BRAND & PROCESSOR</small>
+                        <span class="h6 font-weight-bold text-white">@Model.Brand - @Model.Processor</span>
+                    </div>
+                    <div class="mb-3">
+                        <small class="text-dim d-block">HARDWARE</small>
+                        <span class="h6 font-weight-bold text-white">@Model.RAM GB RAM | @Model.Storage GB Storage</span>
+                    </div>
+                    <div>
+                        <small class="text-dim d-block">DISPLAY</small>
+                        <span class="h6 font-weight-bold text-white">@Model.ScreenSize" Display</span>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col-md-8 fade-up delay-2">
+                <div class="glass-card p-4 h-100">
+                    <h5 class="font-weight-bold mb-4 gradient-text">Model Reliability</h5>
+                    <div class="metrics-grid" style="margin-top: 0;">
+                        <div class="metric-card">
+                            <span class="metric-label">Mean Error (MAE)</span>
+                            <span class="metric-value">₹@ViewBag.MAE</span>
+                        </div>
+                        <div class="metric-card">
+                            <span class="metric-label">RMSE</span>
+                            <span class="metric-value">₹@ViewBag.RMSE</span>
+                        </div>
+                        <div class="metric-card">
+                            <span class="metric-label">R-Squared</span>
+                            <span class="metric-value">@ViewBag.R2</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-5 fade-up delay-3">
+            <a href="/" class="btn btn-primary btn-lg px-5">PREDICT ANOTHER LAPTOP</a>
+            <p class="mt-4 text-dim" style="font-size: 0.8rem;">
+                *Prices are estimates based on historical data and current market trends.
+            </p>
+        </div>
+    </div>
+</div>

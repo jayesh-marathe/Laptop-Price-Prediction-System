@@ -1,0 +1,134 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\Laptop_Price_Prediction_System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD00581-6196-2809-1C04-4F806C4607B1}|Laptop_Price_Prediction_System\\Laptop_Price_Prediction_System.csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\laptop_price_prediction_system\\laptop_price_prediction_system\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6FD00581-6196-2809-1C04-4F806C4607B1}|Laptop_Price_Prediction_System\\Laptop_Price_Prediction_System.csproj|solutionrelative:laptop_price_prediction_system\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD00581-6196-2809-1C04-4F806C4607B1}|Laptop_Price_Prediction_System\\Laptop_Price_Prediction_System.csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\laptop_price_prediction_system\\laptop_price_prediction_system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FD00581-6196-2809-1C04-4F806C4607B1}|Laptop_Price_Prediction_System\\Laptop_Price_Prediction_System.csproj|solutionrelative:laptop_price_prediction_system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD00581-6196-2809-1C04-4F806C4607B1}|Laptop_Price_Prediction_System\\Laptop_Price_Prediction_System.csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\laptop_price_prediction_system\\laptop_price_prediction_system\\views\\home\\result.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6FD00581-6196-2809-1C04-4F806C4607B1}|Laptop_Price_Prediction_System\\Laptop_Price_Prediction_System.csproj|solutionrelative:laptop_price_prediction_system\\views\\home\\result.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD00581-6196-2809-1C04-4F806C4607B1}|Laptop_Price_Prediction_System\\Laptop_Price_Prediction_System.csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\laptop_price_prediction_system\\laptop_price_prediction_system\\mlmodel\\mlmodelhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FD00581-6196-2809-1C04-4F806C4607B1}|Laptop_Price_Prediction_System\\Laptop_Price_Prediction_System.csproj|solutionrelative:laptop_price_prediction_system\\mlmodel\\mlmodelhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD00581-6196-2809-1C04-4F806C4607B1}|Laptop_Price_Prediction_System\\Laptop_Price_Prediction_System.csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\laptop_price_prediction_system\\laptop_price_prediction_system\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FD00581-6196-2809-1C04-4F806C4607B1}|Laptop_Price_Prediction_System\\Laptop_Price_Prediction_System.csproj|solutionrelative:laptop_price_prediction_system\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD00581-6196-2809-1C04-4F806C4607B1}|Laptop_Price_Prediction_System\\Laptop_Price_Prediction_System.csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\laptop_price_prediction_system\\laptop_price_prediction_system\\models\\laptopprediction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FD00581-6196-2809-1C04-4F806C4607B1}|Laptop_Price_Prediction_System\\Laptop_Price_Prediction_System.csproj|solutionrelative:laptop_price_prediction_system\\models\\laptopprediction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD00581-6196-2809-1C04-4F806C4607B1}|Laptop_Price_Prediction_System\\Laptop_Price_Prediction_System.csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\laptop_price_prediction_system\\laptop_price_prediction_system\\models\\laptopdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FD00581-6196-2809-1C04-4F806C4607B1}|Laptop_Price_Prediction_System\\Laptop_Price_Prediction_System.csproj|solutionrelative:laptop_price_prediction_system\\models\\laptopdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\Laptop_Price_Prediction_System\\Laptop_Price_Prediction_System\\Program.cs",
+              "RelativeDocumentMoniker": "Laptop_Price_Prediction_System\\Program.cs",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\Laptop_Price_Prediction_System\\Laptop_Price_Prediction_System\\Program.cs",
+              "RelativeToolTip": "Laptop_Price_Prediction_System\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T04:04:32.371Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Result.cshtml",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\Laptop_Price_Prediction_System\\Laptop_Price_Prediction_System\\Views\\Home\\Result.cshtml",
+              "RelativeDocumentMoniker": "Laptop_Price_Prediction_System\\Views\\Home\\Result.cshtml",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\Laptop_Price_Prediction_System\\Laptop_Price_Prediction_System\\Views\\Home\\Result.cshtml",
+              "RelativeToolTip": "Laptop_Price_Prediction_System\\Views\\Home\\Result.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-16T04:04:16.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\Laptop_Price_Prediction_System\\Laptop_Price_Prediction_System\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Laptop_Price_Prediction_System\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\Laptop_Price_Prediction_System\\Laptop_Price_Prediction_System\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Laptop_Price_Prediction_System\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-16T04:03:51.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MLModelHelper.cs",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\Laptop_Price_Prediction_System\\Laptop_Price_Prediction_System\\MLModel\\MLModelHelper.cs",
+              "RelativeDocumentMoniker": "Laptop_Price_Prediction_System\\MLModel\\MLModelHelper.cs",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\Laptop_Price_Prediction_System\\Laptop_Price_Prediction_System\\MLModel\\MLModelHelper.cs",
+              "RelativeToolTip": "Laptop_Price_Prediction_System\\MLModel\\MLModelHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T04:02:50.056Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\Laptop_Price_Prediction_System\\Laptop_Price_Prediction_System\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Laptop_Price_Prediction_System\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\Laptop_Price_Prediction_System\\Laptop_Price_Prediction_System\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Laptop_Price_Prediction_System\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T04:01:12.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LaptopPrediction.cs",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\Laptop_Price_Prediction_System\\Laptop_Price_Prediction_System\\Models\\LaptopPrediction.cs",
+              "RelativeDocumentMoniker": "Laptop_Price_Prediction_System\\Models\\LaptopPrediction.cs",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\Laptop_Price_Prediction_System\\Laptop_Price_Prediction_System\\Models\\LaptopPrediction.cs",
+              "RelativeToolTip": "Laptop_Price_Prediction_System\\Models\\LaptopPrediction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T03:59:07.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LaptopData.cs",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\Laptop_Price_Prediction_System\\Laptop_Price_Prediction_System\\Models\\LaptopData.cs",
+              "RelativeDocumentMoniker": "Laptop_Price_Prediction_System\\Models\\LaptopData.cs",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\Laptop_Price_Prediction_System\\Laptop_Price_Prediction_System\\Models\\LaptopData.cs",
+              "RelativeToolTip": "Laptop_Price_Prediction_System\\Models\\LaptopData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T03:58:25.199Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
